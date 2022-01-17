@@ -13,7 +13,7 @@
 - **Follow**:    Create an 22-block hole under you
 - **Day**:       Set time to night
 - **Cave**:      Get Mining Fatigue
-- **bed**:       Spawn 7 phantoms
+- **Bed**:       Spawn 7 phantoms
 - **Dragon**:    Play dragon noise, spawn 10 endermite
 - **Coal**:      Set on fire
 - **Iron**:      Spawn aggro iron golem
