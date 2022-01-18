@@ -23,6 +23,7 @@
 - **Water**:     Move slowdown, "gravity" effect: Cannot swim
 - **Block**:     Spawn killer rabbits
 - **Up**:        Launch him hundreds of blocks skyward
+- **Mine**:      Give him random useless stuff
 - **Craft**:     Trap him in stone
 - **Village**:   Spawn invisible witches
 
