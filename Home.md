@@ -18,7 +18,7 @@
 - **Coal**:      Set on fire
 - **Iron**:      Spawn aggro iron golem
 - **Diamond**:   Set to half a heart
-- **Mod**:       Adjust held item count (rarely increase, mostly decrease)
+- **Mod**:       Shuffle inventory
 - **Port**:      Teleport randomly
 - **Water**:     Move slowdown, "gravity" effect: Cannot swim
 - **Block**:     Spawn killer rabbits
@@ -26,6 +26,8 @@
 - **Mine**:      Give him random useless stuff
 - **Craft**:     Trap him in stone
 - **Village**:   Spawn invisible witches
+- **Gam**:       Spawn an explosion nearby. Keyword is gam not game to also work with gaming
+- **Light**:     Spawn 7 lightning strikes nearby
 
 # What am I looking at?
 Jackson is doing a challenge with a goal of beating Minecraft as fast as possible. To make this harder, there is a mod active that will listen to his voice and convert it to text. If the sentence he speaks contains any of the above bolded words in any capacity (for example, saying END will have the same affect as saying friEND) then the corresponding action will occur (5 angry enderman will spawn). Jackson does not know what the words are, so try and trick him into sabotaging himself!
