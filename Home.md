@@ -17,6 +17,7 @@
 - **Dragon**:    Play dragon noise, spawn 10 endermite
 - **Coal**:      Set on fire
 - **Iron**:      Spawn aggro iron golem
+- **Gold**:      Spawn pigmen
 - **Diamond**:   Set to half a heart
 - **Mod**:       Shuffle inventory
 - **Port**:      Teleport randomly
