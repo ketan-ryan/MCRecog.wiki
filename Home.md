@@ -33,5 +33,8 @@
 - **Light**:     Spawn 7 lightning strikes nearby
 - **Bud**:       Push him forward a random amount
 
+## Positive Words: All of these will have a cooldown separate from the other words so he can't spam positive effects.
+- **Poggers**:   Heal 1 heart, 30s cooldown
+
 # What am I looking at?
 Jackson is doing a challenge with a goal of beating Minecraft as fast as possible. To make this harder, there is a mod active that will listen to his voice and convert it to text. If the sentence he speaks contains any of the above bolded words in any capacity (for example, saying END will have the same affect as saying friEND) then the corresponding action will occur (5 angry enderman will spawn). Jackson does not know what the words are, so try and trick him into sabotaging himself!
