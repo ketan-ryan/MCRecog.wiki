@@ -1,4 +1,4 @@
-## These are the words and their triggers. 
+## These are the words and their triggers for the regular (not VoiceAttack) version of the mod.
 ### Mobs spawned will not drop anything when killed.
 
 # Words
