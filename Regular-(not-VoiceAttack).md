@@ -41,7 +41,7 @@
 - **Ink**:       Ink splat on screen
 - **Bud**:       Knock player back in random direction
 
-## Positive Words: All of these will have a cooldown separate from the other words so he can't spam positive effects.
+## Positive Words: All of these will have a cooldown separate from the other words so you can't spam positive effects.
 - **Poggers**:         Heal 1 heart, 30s cooldown
 - **Bless me papi**:   No effects at all for 20s. 90s cooldown
 - **Thing**:           Give iron nugget, 20s cooldown
